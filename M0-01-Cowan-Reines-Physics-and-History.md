@@ -3,9 +3,10 @@
 - 調査日: 2026-11-29
 - 対応タスク: [M0-01 / Issue #1](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/1)
 - 正本: [docs/physics_notes.md (main)](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/physics_notes.md)
-- レビュー修正版: [PR #6](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/6) / [参照版 4239dbd](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/4239dbdc4e7d8f7490a15a24e791c35e5eb2960b/docs/physics_notes.md)
+- 反映済み PR: [PR #6](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/6)（マージ時点の版: [2437e7f](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/2437e7f71cc2f4e9fb95a2b86a0ab814763d10ea/docs/physics_notes.md)）
 
-本ページは調査結果の要約と出典を掲載する。上記 PR のマージまでは参照版を参照し、マージ後は main の正本を参照する。詳細な数値、条件、図、出典の該当箇所は正本に記録する。
+本ページは調査結果の要約と出典を掲載する。
+詳細な数値、条件、図、出典の該当箇所は `main` の正本を参照する。
 
 ## 調査結果
 
