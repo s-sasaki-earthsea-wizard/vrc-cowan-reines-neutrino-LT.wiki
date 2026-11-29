@@ -1,0 +1,31 @@
+# M0-02: Python 遅延同時計測モデルと事前検証条件
+
+- 策定日: 2026-11-29
+- 対応タスク: [M0-02 / Issue #2](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/2)
+- 状態: 設計書作成・事前確認完了、PR レビュー中（実装・実験は未実施）
+- レビュー対象: [PR #8](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8) / コミット版 `ee86d9e`
+- 正本（レビュー版）: [docs/python_coincidence_model.md](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/ee86d9e04823f577410d8508b1ef7ffa4b1d134f/docs/python_coincidence_model.md)
+- 判断記録: [ADR-0002](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0002-Python-Delayed-Coincidence-Model)
+- 物理的根拠: [M0-01 物理と史実（main）](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/physics_notes.md)
+
+## 承認済みプランの作業結果
+
+| Step | 状態 | 結果と正本の参照箇所 |
+| --- | --- | --- |
+| 1. 生成モデル | 設計済み | 指数分布の平均遅延 4 µs、合成エネルギー分布、独立背景候補のポアソン過程、単位と観測端を定義（§2–3） |
+| 2. 選別規則 | 設計済み | 二槽の観測候補を形成し、時間差 0 < Δt ≤ W、時刻順・非再利用でペアを選ぶ（§4） |
+| 3. 評価指標 | 設計済み | 真のペア受理率、純度、誤ペア区分、遅延分布、ゼロ分母と欠測の扱いを規定（§5） |
+| 4. 解析式 | 設計済み | 指数分布の時間窓受理率、背景の有限観測端補正、全適格対の期待値・分散、競合による受理数の限界を整理（§6） |
+| 5. 検証条件 | 設計済み | 6 窓・独立 3 シード、E01〜E04 の試行条件、統計的許容差と小標本時の判定を固定（§7–8） |
+| 6. 整合性確認 | 完了 | 解析式の参照数表を乱数なしで再計算し、Markdown の表・リンク・空白などを検査。未決事項を後続タスクへ分離（§1、§9） |
+| 7. PR レビュー | レビュー待ち | [PR #8](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8) で正本の変更をレビュー |
+
+## 設計結果の読み方
+
+E01 は生成遅延、E02 は独立背景の偶発対数、E03 は競合を除いた信号の時間窓受理率、E04 は信号・背景が混在する場合のトレードオフを対象とする。E02 の低占有率近似を混在時の一対一選別の厳密な期待値とみなさない。
+
+設定値は教育用の仮定であり、1956 年の実装置の計数率や分布の再現ではない。史実の値・条件・出典は [M0-01 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/physics_notes.md)、モデルの仮定と適用限界は [設計書のレビュー版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/ee86d9e04823f577410d8508b1ef7ffa4b1d134f/docs/python_coincidence_model.md) を参照する。
+
+## 後続タスク
+
+M0-03 では観測ヒット、生成真値、実行条件のデータ契約を定義する。M1 でコードと決定的な単体テスト、M2 で事前設計に従った数値実験を行う。現時点では実験結果や実験の合否は存在しない。
