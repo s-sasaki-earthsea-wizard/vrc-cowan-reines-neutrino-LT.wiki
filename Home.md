@@ -1,5 +1,7 @@
 Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 
+調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/main/docs) を正本とする。Wiki には要点・出典と正本へのリンクを掲載し、レビュー中の資料は PR と参照版を明記する。
+
 ## Architecture Decision Records (ADR)
 
 - [ADR-0001: Python と Geant4 による段階的な実装・数値実験](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0001-Implementation-and-Experiment-Plan) — Proposed (2026-11-29)
