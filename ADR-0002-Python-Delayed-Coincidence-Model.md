@@ -1,10 +1,10 @@
 # ADR-0002: Python 遅延同時計測モデルの設計と事前検証
 
 - 日付: 2026-11-29
-- ステータス: Accepted（作業方針は承認済み、設計書の PR はレビュー中）
+- ステータス: Accepted（作業方針は承認済み、初回レビューの指摘を反映、設計書の PR は再レビュー待ち）
 - 対応タスク: [M0-02 / Issue #2](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/2)
-- レビュー対象: [PR #8](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8) / コミット版 `ee86d9e`
-- 正本（レビュー版）: [ADR-0002](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/ee86d9e04823f577410d8508b1ef7ffa4b1d134f/docs/adr/0002-python-delayed-coincidence-model.md)
+- レビュー対象: [PR #8](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8) / コミット版 `24b7263`
+- 正本（レビュー版）: [ADR-0002](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/24b7263900c726d54a10d9ec0bed110f29382f70/docs/adr/0002-python-delayed-coincidence-model.md)
 - 関連する設計: [M0-02 の作業結果](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-02-Python-Delayed-Coincidence-Model)
 
 ## 決定の要点
