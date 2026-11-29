@@ -6,7 +6,7 @@ Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 
 - [ADR-0001: Python と Geant4 による段階的な実装・数値実験](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0001-Implementation-and-Experiment-Plan) — Proposed (2026-11-29)
 
-- [ADR-0002: Python 遅延同時計測モデルの設計と事前検証](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0002-Python-Delayed-Coincidence-Model) — Accepted（作業方針）、[PR #8 初回指摘対応済み・再レビュー待ち](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8)
+- [ADR-0002: Python 遅延同時計測モデルの設計と事前検証](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0002-Python-Delayed-Coincidence-Model) — Accepted (2026-11-29)
 
 ## Research Notes
 
@@ -14,4 +14,4 @@ Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 
 ## Design Notes
 
-- [M0-02: Python 遅延同時計測モデルと事前検証条件](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-02-Python-Delayed-Coincidence-Model) — 2026-11-29、[PR #8 初回指摘対応済み・再レビュー待ち](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8)
+- [M0-02: Python 遅延同時計測モデルと事前検証条件](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-02-Python-Delayed-Coincidence-Model) — 2026-11-29

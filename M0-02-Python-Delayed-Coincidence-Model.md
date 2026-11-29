@@ -2,9 +2,9 @@
 
 - 策定日: 2026-11-29
 - 対応タスク: [M0-02 / Issue #2](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/2)
-- 状態: 初回レビューの指摘 9 件を反映、再レビュー待ち（実装・実験は未実施）
-- レビュー対象: [PR #8](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8) / コミット版 `24b7263`
-- 正本（レビュー版）: [docs/python_coincidence_model.md](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/24b7263900c726d54a10d9ec0bed110f29382f70/docs/python_coincidence_model.md)
+- 状態: 設計完了・`main` 反映済み（実装・実験は未実施）
+- 正本: [docs/python_coincidence_model.md (main)](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/python_coincidence_model.md)
+- 反映済み PR: [PR #8](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8)（マージ時点の版: [c233083](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/c233083df51765bb36b229cd093a980d767f23d3/docs/python_coincidence_model.md)）
 - 判断記録: [ADR-0002](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0002-Python-Delayed-Coincidence-Model)
 - 物理的根拠: [M0-01 物理と史実（main）](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/physics_notes.md)
 
@@ -18,17 +18,17 @@
 | 4. 解析式 | 設計済み | 指数分布の時間窓受理率、背景の有限観測端補正、全適格対の期待値・分散、競合による受理数の限界を整理（§6） |
 | 5. 検証条件 | 設計済み | 6 窓・独立 3 シード、E01〜E04 の試行条件、統計的許容差と小標本時の判定を固定（§7–8） |
 | 6. 整合性確認 | 完了 | 解析式の参照数表を乱数なしで再計算し、Markdown の表・リンク・空白などを検査。未決事項を後続タスクへ分離（§1、§9） |
-| 7. PR レビュー | 初回指摘 9 件対応済み・再レビュー待ち | [PR #8](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8) で正本の変更をレビュー |
+| 7. PR レビュー | 完了（マージ済み） | [PR #8](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8) で正本の変更をレビュー・マージ |
 
 ## レビュー対応
 
-初回レビューで解析式・数値表の独立検算に問題は指摘されなかった。コメント 9 件への対応として、同時刻の候補形成・ID 順序・エネルギー境界、誤ペア区分、ヒストグラム境界、解析式の対称性の説明、統計判定の詳細を明確化した。GitHub Markdown API で数式 131 個と表 10 個の変換を検査済み。ブラウザ上の実描画の目視確認は未実施である。詳細は上記 PR と修正コミット版を参照する。
+初回レビューで解析式・数値表の独立検算に問題は指摘されなかった。コメント 9 件への対応として、同時刻の候補形成・ID 順序・エネルギー境界、誤ペア区分、ヒストグラム境界、解析式の対称性の説明、統計判定の詳細を明確化した。GitHub Markdown API で数式 131 個と表 10 個の変換を検査済み。ブラウザ上の実描画の目視確認は未実施である。詳細は反映済み PR と `main` の正本を参照する。
 
 ## 設計結果の読み方
 
 E01 は生成遅延、E02 は独立背景の偶発対数、E03 は競合を除いた信号の時間窓受理率、E04 は信号・背景が混在する場合のトレードオフを対象とする。E02 の低占有率近似を混在時の一対一選別の厳密な期待値とみなさない。
 
-設定値は教育用の仮定であり、1956 年の実装置の計数率や分布の再現ではない。史実の値・条件・出典は [M0-01 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/physics_notes.md)、モデルの仮定と適用限界は [設計書のレビュー版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/24b7263900c726d54a10d9ec0bed110f29382f70/docs/python_coincidence_model.md) を参照する。
+設定値は教育用の仮定であり、1956 年の実装置の計数率や分布の再現ではない。史実の値・条件・出典は [M0-01 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/physics_notes.md)、モデルの仮定と適用限界は [M0-02 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/python_coincidence_model.md) を参照する。
 
 ## 後続タスク
 
