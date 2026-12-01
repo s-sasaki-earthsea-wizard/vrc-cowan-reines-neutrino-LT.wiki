@@ -10,6 +10,9 @@ Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 
 - [ADR-0003: Python と Geant4 の共通データ契約](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0003-Common-Data-Format) — Proposed (2026-11-30)
 
+- [ADR-0004: 開発環境の分離](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0004-Development-Environment) — Proposed / [PR #11](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/11)
+- [ADR-0005: LT の主題と段階的な構成](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0005-Talk-Goals-and-Scope) — Proposed / [Draft PR #12](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/12)
+
 ## Research Notes
 
 - [M0-01: ライネス＝コーワン実験の物理と史実](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-01-Cowan-Reines-Physics-and-History) — 2026-11-29
@@ -18,3 +21,10 @@ Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 
 - [M0-02: Python 遅延同時計測モデルと事前検証条件](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-02-Python-Delayed-Coincidence-Model) — 2026-11-29
 - [M0-03: Python / Geant4 共通データ形式（v1）](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-03-Common-Data-Format) — 2026-11-30
+
+- [M0-04: 開発・数値実験環境調査](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-04-Development-Environment) — レビュー中 (2026-12-02)
+- [M0-05: LT のゴールと構成案](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-05-Talk-Outline) — 議論用 Draft (2026-12-02)
+
+## Development Guide
+
+- 共通開発・AI 支援規約（レビュー中）: [PR #10](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/10)、[AGENTS.md @ ee5a9d7](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/ee5a9d75e65c1f4003a7ace78b2b786890a99b7b/AGENTS.md)
