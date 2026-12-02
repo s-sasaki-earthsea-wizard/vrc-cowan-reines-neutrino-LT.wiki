@@ -23,7 +23,7 @@ Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 - [M0-03: Python / Geant4 共通データ形式（v1）](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-03-Common-Data-Format) — 2026-11-30
 
 - [M0-04: 開発・数値実験環境調査](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-04-Development-Environment) — レビュー中 (2026-12-02)
-- [M0-05: LT のゴールと構成案](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-05-Talk-Outline) — 議論用 Draft (2026-12-02)
+- [M0-05: LT のゴールと構成案](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-05-Talk-Outline) — 議論用 Draft（30 分・2027 年 1 月中旬以降予定、Python 優先） (2026-12-02)
 
 ## Development Guide
 
