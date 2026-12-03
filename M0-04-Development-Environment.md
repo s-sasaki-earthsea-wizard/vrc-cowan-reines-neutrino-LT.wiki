@@ -1,10 +1,14 @@
 # M0-04: 開発・数値実験環境調査
 
-- 状態: **レビュー中**（2026-12-02）。未マージ。
-- [PR #11](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/11) / [Issue #4](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/4)
-- 正本候補: [docs/development_environment.md @ 0d133e5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/0d133e5cd8335d0ea962b17019ff7c0990b9e052/docs/development_environment.md)
+- 状態: 調査マージ済み（[PR #11](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/11)、[Issue #4](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/4)）。
+- 正本: [開発環境調査と M1-01 の検証](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/76480ba891efe2b573ae1ab77494528e9eb683d3/docs/development_environment.md)
 - [ADR-0004](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0004-Development-Environment)
 
-検証済み: Python 3.12.7 と uv 全 workspace 同期・import、Matplotlib PNG 出力、Node 24.23.0 のスライド HTTP 配信、Ubuntu 24.04 の ARM64 コンテナ起動。デフォルトの uv sync と Node 26 には課題があり、pytest は 0 件。
+調査時は Python 3.12.7 と uv の workspace 同期・import、Matplotlib PNG 出力、Node 24.23.0 のスライド HTTP 配信、Ubuntu 24.04 ARM64 コンテナ起動を確認した。
+当時は pytest 0 件。
 
-Geant4 11.4.3 の構築とデータセットに関する調査のみ実施。実ビルド・バッチ実行は未実施で M3-01/02 へ引き継ぐ。根拠は [公式配布ページ](https://geant4.web.cern.ch/download/)、[公式インストールガイド](https://geant4.web.cern.ch/documentation/dev/ig_html/InstallationGuide/installguide.html) および正本候補の参照先を参照。
+M1-01（[PR #14](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/14)）で mise・ロック済み workspace と Makefile を整備し、Python 3.12.16 / uv 0.9.18、Node 24.23.0 を使用する環境で install、serve、2 件の test を検証した。
+現行手順は [README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/76480ba891efe2b573ae1ab77494528e9eb683d3/README.md) を参照。
+
+Geant4 は実ビルド・バッチ実行未実施。
+採用版を M3-01 で固定する。
