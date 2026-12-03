@@ -35,7 +35,7 @@ Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 - [M1-04: 観測候補の形成と遅延同時計測](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-04-Coincidence-Selection) — マージ済み [PR #16](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/16)
 - [M1-05: 選別の決定的テストと生成器との結合](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-05-Selection-Tests) — マージ済み PR #16
 
-M1-06 はレビュー中の [PR #20](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/20)（[レビュー対象版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/722267ef58d6b3821b198c58c687a43264f7aa43/docs/m1_06_pulse_shape.md)）。
+M1-06 はレビュー対応済み・未マージの [PR #20](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/20)（[レビュー対応版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/2265df0752a34ccbabb9fea2d28b47b1ceab6942/docs/m1_06_pulse_shape.md)）。
 M2-01 は実装前の [Draft PR #21](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/21)（[設計ドラフト版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/0e750d211041ad040896102ac815a749ca2c48b2/docs/m2_01_evaluation.md)）。
 いずれも未マージであり、正本索引への追加はマージ後。
 
