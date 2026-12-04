@@ -1,6 +1,6 @@
 Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 
-調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/5170273f671cc9301b7bd7d3256eab2ff3534f5a/docs) を正本とする。Wiki には要点・出典と正本へのリンクを掲載し、レビュー中の資料は PR と参照版を明記する。
+調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs) を正本とする。Wiki には要点・出典と正本へのリンクを掲載し、レビュー中の資料は PR と参照版を明記する。
 
 ## Architecture Decision Records (ADR)
 
@@ -35,9 +35,7 @@ Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 - [M1-04: 観測候補の形成と遅延同時計測](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-04-Coincidence-Selection) — マージ済み [PR #16](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/16)
 - [M1-05: 選別の決定的テストと生成器との結合](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-05-Selection-Tests) — マージ済み PR #16
 - [M1-06: 模式的なパルス波形](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-06-Illustrative-Pulse-Shape) — マージ済み [PR #20](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/20)
-
-M2-01 は実装・検証済み、レビュー中の [PR #21](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/21)（[レビュー対象版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8277a34377d000d2ac76395db43443465d29ca36/docs/m2_01_evaluation.md)）。
-M2-01 は未マージであり、正本索引への追加はマージ後。
+- [M2-01: 真偽分類と評価集計](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-01-Truth-Evaluation) — マージ済み [PR #21](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/21)
 
 ## Development Guide
 
