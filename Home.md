@@ -1,6 +1,21 @@
-Welcome to the vrc-cowan-reines-neutrino-LT wiki!
+# ライネス＝コーワン実験 — VRChat 物理学集会 LT
 
-調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs) を正本とする。Wiki には要点・出典と正本へのリンクを掲載し、レビュー中の資料は PR と参照版を明記する。
+調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs) を正本とする。
+Wiki には要点・出典と正本へのリンクを掲載し、レビュー中の資料は PR と参照版を明記する。
+
+## 現在の到達点（2026-12-05 JST）
+
+1956 年のライネス＝コーワン実験を題材に、遅延同時計測が反ニュートリノ検出の手掛かりになる理由と限界を説明する。
+
+- M0: 物理・数値モデル・共通データ契約・環境調査は完了、LT 構成のみ議論継続（[#5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5)）。
+- M1: Python の共通型、生成器、選別器、模式波形の全6タスク完了。
+- M2-01: 真値による事後評価を実装・検証・マージ済み（[#21](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/21)）。
+- 現行 main（[8c13913](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/8c139134ee6a9f28645152e2f83ac83f49f330dc)）で標準 make test **363 件合格**。
+- 次: M2-02 の CLI と CSV/JSON 保存、M2-03 の正式数値実験、M2-04 の発表図。
+
+**[成果・検証・今後のロードマップ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Project-Status-and-Roadmap)** に、全体の進捗と未検証事項、実装の構成、次の課題をまとめている。
+
+Python の評価・規模スモークは検証済みだが、正式な3シード・全窓の数値実験や Geant4 の検出器応答はまだ実施していない。
 
 ## Architecture Decision Records (ADR)
 

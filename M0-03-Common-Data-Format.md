@@ -2,12 +2,12 @@
 
 - 策定日: 2026-11-30
 - 対応タスク: [M0-03 / Issue #3](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/3)
-- 状態: 設計完了・`main` 反映済み（本実装・数値実験は未実施）
-- 正本: [docs/data_format.md (main)](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/data_format.md)
+- 状態: 設計完了・main 反映済み（Python の型・選別・評価は実装済み、永続化・正式試行は未実施）
+- 正本: [docs/data_format.md (main)](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/data_format.md)
 - 反映済み PR: [PR #9](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/9)（マージ時点の版: [956b7bc](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/956b7bc00b87071a052dee0901e4ad62f038a6c3/docs/data_format.md)）
 - 判断記録: [ADR-0003](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0003-Common-Data-Format)
-- 選別・評価仕様: [M0-02 設計書（main）](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/python_coincidence_model.md)
-- 手製サンプル: [docs/examples/common_data_v1/](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/main/docs/examples/common_data_v1/README.md)
+- 選別・評価仕様: [M0-02 設計書（main）](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/python_coincidence_model.md)
+- 手製サンプル: [docs/examples/common_data_v1/](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/examples/common_data_v1/README.md)
 
 本ページは共通データ契約 v1.0.0 の要約と正本リンクを掲載する。
 詳細な列定義、制約、変換手順、検証項目は `main` の正本を参照する。
@@ -22,4 +22,6 @@
 
 ## 後続タスク
 
-M1-02 / M1-05 で型・入力検証・決定的テスト、M2 で結果保存と集計、M4 で Geant4 出力と変換器（ビン幅の検証を含む）を実装する。
+M1 で型・入力検証・選別・決定的テスト、[M2-01](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-01-Truth-Evaluation) で評価集計を実装・検証した。
+次の M2-02 では CLI と CSV/JSON 往復・metadata・保存結果の参照整合性を検証する。
+Geant4 の出力・変換器（ビン幅の検証を含む）は M4 の範囲。

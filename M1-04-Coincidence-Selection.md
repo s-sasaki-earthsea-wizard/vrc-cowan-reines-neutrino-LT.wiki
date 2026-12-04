@@ -5,4 +5,4 @@
 
 観測区間ごとに同一 triad・同時刻の両槽ヒットを候補化し、エネルギー分類と時間窓の規則で一対一ペアを形成する。
 真値は選別器に渡さず、区間の対応は呼び出し側で保持する。
-真偽評価は M2-01。
+真偽評価は [M2-01](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-01-Truth-Evaluation) で実装・検証済み。

@@ -8,3 +8,4 @@
 マージ後の標準 make test は363件合格。
 独立参照・変種検証、小規模結合と seed 42・1窓の計画規模スモークを確認した。
 CLI と CSV/JSON は M2-02、正式統計試行と不確かさは M2-03、発表図は M2-04。
+次の課題は [成果・ロードマップ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Project-Status-and-Roadmap) を参照。
