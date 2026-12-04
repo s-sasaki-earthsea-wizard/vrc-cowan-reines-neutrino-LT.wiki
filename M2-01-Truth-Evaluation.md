@@ -7,5 +7,6 @@
 適用外の真値依存項目は null とし、観測計数を保持する。
 マージ後の標準 make test は363件合格。
 独立参照・変種検証、小規模結合と seed 42・1窓の計画規模スモークを確認した。
-CLI と CSV/JSON は M2-02、正式統計試行と不確かさは M2-03、発表図は M2-04。
+評価器を変更せずに [M2-03 の正式統計試行](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-03-Formal-Numerical-Experiments) と [M2-04 の発表図](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-04-Presentation-Figures) を作成した（[PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（[269382d](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/269382d3f1fd99b41f66571806d01508aaeec3d1)、レビュー中・未マージ））。
+汎用 CLI と CSV/JSON 読み戻しは M2-02 の残作業。
 次の課題は [成果・ロードマップ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Project-Status-and-Roadmap) を参照。

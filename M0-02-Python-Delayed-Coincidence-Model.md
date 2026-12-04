@@ -2,7 +2,7 @@
 
 - 策定日: 2026-11-29
 - 対応タスク: [M0-02 / Issue #2](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/2)
-- 状態: 設計完了・main 反映済み（M1 と M2-01 の実装・検証も完了、正式試行は未実施）
+- 状態: 設計完了・main 反映済み（M1 と M2-01 の実装・検証も完了、正式試行は [PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（[269382d](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/269382d3f1fd99b41f66571806d01508aaeec3d1)、レビュー中・未マージ））
 - 正本: [docs/python_coincidence_model.md (main)](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/python_coincidence_model.md)
 - 反映済み PR: [PR #8](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/8)（マージ時点の版: [c233083](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/c233083df51765bb36b229cd093a980d767f23d3/docs/python_coincidence_model.md)）
 - 判断記録: [ADR-0002](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0002-Python-Delayed-Coincidence-Model)
@@ -39,5 +39,6 @@ E02 の低占有率近似を混在時の一対一選別の厳密な期待値と�
 ## 後続タスク
 
 [M0-03](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M0-03-Common-Data-Format) のデータ契約に沿い、M1 で生成・選別・表示用波形を実装し、[M2-01](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-01-Truth-Evaluation) で評価・計数・分布を実装した。
-小規模結合と計画規模スモークは検証済みだが、事前固定の E01〜E04 の正式試行・統計判定は M2-03 で行う。
-正式な実験結果や実験の合否はまだ存在しない。
+main は小規模結合と計画規模スモークまで検証済み。
+事前条件を変更せずに実施した [M2-03 の正式試行・統計判定](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-03-Formal-Numerical-Experiments) は [PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（[269382d](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/269382d3f1fd99b41f66571806d01508aaeec3d1)、レビュー中・未マージ） に記録した。
+設計上の判定条件とシミュレーションの実測結果は区別する。

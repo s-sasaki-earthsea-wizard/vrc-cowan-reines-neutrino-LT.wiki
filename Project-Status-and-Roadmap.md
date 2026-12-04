@@ -3,6 +3,7 @@
 - 更新日: 2026-12-05（JST）
 - 確認版: main [8c13913](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/8c139134ee6a9f28645152e2f83ac83f49f330dc)（PR [#21](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/21) のマージ後）。
 - 正本: [実装・数値実験計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/implementation_plan.md)、[README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/README.md)、[発表概要](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/project_overview.md)。
+- レビュー中の追加成果: [PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（[269382d](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/269382d3f1fd99b41f66571806d01508aaeec3d1)、レビュー中・未マージ）、M2-03/04。
 - 索引: [Wiki Home](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Home)。
 
 ## 1. ゴールと現在地
@@ -12,16 +13,16 @@
 2027 年 1 月中旬以降の 30 分発表を見込むが、具体日・質疑枠は未確定。
 Python 優先版を先に完成させ、余力と検証状況によって Geant4 の比較を追加する。
 
-**到達点: Python で合成観測を生成し、観測のみで遅延同時計測を適用し、真値で事後評価できる。
-**
-これから再現可能な実験バンドルの作成と、事前固定した統計試行・発表図へ進む。
-GitHub で確認した open Issue は LT 構成 [#5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5) のみで、open PR は 0 件（この時点で M2-02 の Issue は未作成）。
+**main の到達点: Python で合成観測を生成し、観測のみで遅延同時計測を適用し、真値で事後評価できる。**
+追加の正式試行と発表図をレビュー中で、マージ済みの完了数にはまだ加えていない。
+GitHub で確認した open Issue は LT 構成 [#5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5) のみで、open PR は [#22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22) の1件。
+M2-02 の汎用 CLI は未完了。
 
 | マイルストーン | 状態 | 到達点・残作業 |
 | --- | --- | --- |
 | M0 物理・設計 | 4/5 完了 | モデル・データ契約・環境調査済み、M0-05 構成は中間ベースライン |
 | M1 Python 基盤 | 6/6 完了 | 共通型、生成、選別、決定的テスト、模式パルス |
-| M2 Python 数値実験 | 1/5 完了 | M2-01 評価器済み、CLI・正式試行・図・下書きは未着手 |
+| M2 Python 数値実験 | 1/5 マージ済み、2/5 レビュー中 | M2-01 マージ済み、M2-03・M2-04 は [PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)、M2-02 の汎用 CLI・M2-05 の下書きは未完了 |
 | M3 Geant4 基盤 | 未着手 | M0-04 の環境調査済み、Geant4 本体のビルド・バッチ検証は未実施 |
 | M4 検出応答 | 未着手 | 検出・変換・E05〜E07 |
 | M5 比較・発表準備 | 未着手 | 検証済み結果の比較、資料完成、再現手順、リハーサル |
@@ -41,6 +42,8 @@ GitHub で確認した open Issue は LT 構成 [#5](https://github.com/s-sasaki
 | M1-04/05 | [観測だけの選別器](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-04-Coincidence-Selection)と [決定的な単体・結合テスト](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-05-Selection-Tests) | [#16](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/16) |
 | M1-06 | [表示専用の模式波形](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-06-Illustrative-Pulse-Shape)と小規模 PNG 例 | [#20](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/20) |
 | M2-01 | [真偽分類・評価・集計](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-01-Truth-Evaluation)、独立計数・分布、計画規模のスモーク | [#21](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/21) |
+| M2-03 | **レビュー中**：[正式数値実験と事前判定](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-03-Formal-Numerical-Experiments)、12 実行・54 選別、集計・不確かさ・再現条件を保存 | [#22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22) |
+| M2-04 | **レビュー中**：[発表用 F3〜F6](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-04-Presentation-Figures)、PNG/SVG の作図・再生成確認 | [#22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22) |
 
 ## 3. 実装の構成
 
@@ -101,8 +104,17 @@ make test
 .venv/bin/python scripts/smoke_pulse.py /tmp/pulse-example.png
 ```
 
-今回 Wiki 更新で再実行したのは make test のみ。
-スモークと模式例の検証結果は各マージ時の記録に基づく。
+上記 main のスモークと模式例の検証結果は各マージ時の記録に基づく。
+
+### 追加の正式試行・発表図（レビュー中）
+
+[PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（[269382d](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/269382d3f1fd99b41f66571806d01508aaeec3d1)、レビュー中・未マージ） では seed 42/43/44 で E01〜E04 の固定条件を実行し、全12実行・54窓別選別を正常終了した。
+E01 の Gamma 和・CDF、E02 の全6窓の X 判定、E03 の全6窓の厳密二項予測範囲が事前判定を満たした。
+E04 は全窓の件数保存と適格対上限等の決定的整合条件を満たした（純度・効率の理論一致の統計判定は設定していない）。
+W=16→32 µs で真の受理率は 95.04→94.03%、純度は 59.52→42.68%、誤ペアは 19,373→37,861 件（3 seed 合計）となった。
+新規28件を含む全391テスト合格、保存生 CSV 114 ファイルのハッシュ照合、PNG/SVG 計8ファイルの再生成一致を PR 作成時に再確認した。
+詳細は [正式実験報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/269382d3f1fd99b41f66571806d01508aaeec3d1/docs/m2_03_formal_experiments.md)、[集計](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/269382d3f1fd99b41f66571806d01508aaeec3d1/data/results/formal-v1/aggregate.json)、[作図記録](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/269382d3f1fd99b41f66571806d01508aaeec3d1/docs/m2_04_presentation_figures.md)。
+別の全規模実験を再実行したわけではない。
 
 ## 5. 次の優先課題
 
@@ -117,16 +129,18 @@ make test
 - 手製 v1 サンプルと決定的なテストによる往復・再現性検証。
 
 上は次のタスクの範囲であり、実装済みとみなさない。
+[PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22) の専用ドライバは正式試行の保存に限定し、任意設定・既存バンドル読み戻しの汎用 CLI を完成させるものではない。
 
 ### Python 優先版を完成させる工程
 
 | 順序 | 成果物 |
 | --- | --- |
-| M2-03 | E01〜E04 の正式試行（seed 42/43/44、窓掃引は6窓）、解析参照・不確かさ・事前判定・再現条件を保存 |
-| M2-04 | 模式波形・時間窓、遅延分布、受理率・純度・偶発背景の発表用図 F3〜F6 |
+| M2-03 | [正式実験・判定](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-03-Formal-Numerical-Experiments) は実行・保存済み、[PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22) のレビューとマージ待ち |
+| M2-04 | [発表図 F3〜F6](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-04-Presentation-Figures) は作成・検証済み、[PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22) のレビューとマージ待ち |
 | M2-05 | Python だけで成立する30分 LT の下書き（発表条件・構成 M0-05 の合意が必要） |
 
 M0-05 の具体日・質疑枠・聴衆の前提知識・説明の比重・参加型要素・資料公開/録画・タイトルと構成の承認は [#5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5) で継続する。
 Geant4 は M3〜M4 で別工程として検証し、M5 で比較と発表準備を行う。
-正式な数値実験、最終図、Geant4 はまだ未実施。
+正式数値実験と Python 発表用図はレビュー中。
+汎用 M2-02、スライドへの配置、Geant4 比較、会場での表示検証は未実施。
 史実の観測結果、設定した合成モデル、数値実験で得た結果は引き続き区別する。

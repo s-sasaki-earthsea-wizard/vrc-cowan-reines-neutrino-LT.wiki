@@ -2,7 +2,7 @@
 
 - 策定日: 2026-11-30
 - 対応タスク: [M0-03 / Issue #3](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/3)
-- 状態: 設計完了・main 反映済み（Python の型・選別・評価は実装済み、永続化・正式試行は未実施）
+- 状態: 設計完了・main 反映済み（Python の型・選別・評価は実装済み、正式試行専用の保存は [PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（[269382d](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/269382d3f1fd99b41f66571806d01508aaeec3d1)、レビュー中・未マージ））
 - 正本: [docs/data_format.md (main)](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/data_format.md)
 - 反映済み PR: [PR #9](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/9)（マージ時点の版: [956b7bc](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/956b7bc00b87071a052dee0901e4ad62f038a6c3/docs/data_format.md)）
 - 判断記録: [ADR-0003](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0003-Common-Data-Format)
@@ -23,5 +23,6 @@
 ## 後続タスク
 
 M1 で型・入力検証・選別・決定的テスト、[M2-01](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-01-Truth-Evaluation) で評価集計を実装・検証した。
-次の M2-02 では CLI と CSV/JSON 往復・metadata・保存結果の参照整合性を検証する。
+[M2-03](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-03-Formal-Numerical-Experiments) では正式試行専用ドライバで v1 形式の観測・真値・選別結果・メタデータと集計を保存した（[PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（[269382d](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/269382d3f1fd99b41f66571806d01508aaeec3d1)、レビュー中・未マージ））。
+M2-02 は引き続き未完了で、汎用 CLI と CSV/JSON 往復・metadata・保存結果の参照整合性を検証する。
 Geant4 の出力・変換器（ビン幅の検証を含む）は M4 の範囲。

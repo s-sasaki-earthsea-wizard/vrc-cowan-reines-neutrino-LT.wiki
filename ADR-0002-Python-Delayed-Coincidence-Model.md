@@ -16,5 +16,6 @@
   適格候補対の解析値と一対一制約下の受理数を区別する。
 - 作業を設計に限定し、スキーマは M0-03、コードは M1、数値実験は M2 で行う。
 
-設計に基づく生成・選別・評価は M1 と M2-01 で実装・検証済みであり、正式な統計判定は M2-03 で行う。
+設計に基づく生成・選別・評価は M1 と M2-01 で実装・検証済み。
+事前固定の判定による [M2-03 の正式実験](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-03-Formal-Numerical-Experiments) は [PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（[269382d](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/269382d3f1fd99b41f66571806d01508aaeec3d1)、レビュー中・未マージ） に提出しており、設計の決定自体は変更していない。
 承認された 7 ステップ、代替案、設計上のトレードオフの詳細は `main` の正本を参照する。
