@@ -1,6 +1,6 @@
 Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 
-調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/76480ba891efe2b573ae1ab77494528e9eb683d3/docs) を正本とする。Wiki には要点・出典と正本へのリンクを掲載し、レビュー中の資料は PR と参照版を明記する。
+調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/5170273f671cc9301b7bd7d3256eab2ff3534f5a/docs) を正本とする。Wiki には要点・出典と正本へのリンクを掲載し、レビュー中の資料は PR と参照版を明記する。
 
 ## Architecture Decision Records (ADR)
 
@@ -34,10 +34,10 @@ Welcome to the vrc-cowan-reines-neutrino-LT wiki!
 - [M1-03: 信号・背景生成器](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-03-Signal-and-Background-Generation) — マージ済み PR #17
 - [M1-04: 観測候補の形成と遅延同時計測](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-04-Coincidence-Selection) — マージ済み [PR #16](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/16)
 - [M1-05: 選別の決定的テストと生成器との結合](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-05-Selection-Tests) — マージ済み PR #16
+- [M1-06: 模式的なパルス波形](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M1-06-Illustrative-Pulse-Shape) — マージ済み [PR #20](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/20)
 
-M1-06 はレビュー対応済み・未マージの [PR #20](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/20)（[レビュー対応版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/2265df0752a34ccbabb9fea2d28b47b1ceab6942/docs/m1_06_pulse_shape.md)）。
-M2-01 は実装前の [Draft PR #21](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/21)（[設計ドラフト版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/0e750d211041ad040896102ac815a749ca2c48b2/docs/m2_01_evaluation.md)）。
-いずれも未マージであり、正本索引への追加はマージ後。
+M2-01 は実装・検証済み、レビュー中の [PR #21](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/21)（[レビュー対象版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8277a34377d000d2ac76395db43443465d29ca36/docs/m2_01_evaluation.md)）。
+M2-01 は未マージであり、正本索引への追加はマージ後。
 
 ## Development Guide
 
