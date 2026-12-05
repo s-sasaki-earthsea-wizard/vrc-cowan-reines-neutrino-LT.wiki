@@ -6,4 +6,4 @@
 
 観測・真値の分離、不変の共通型、run 内参照検証、生成設定・選別条件と乱数系列を提供する。
 seed と experiment_id の入力語の曖昧さを防ぐ制約をレビューで追加し、既定の試行系列を維持した。
-CSV/JSON の往復・実行メタデータの保存は M2-02。
+CSV/JSON の往復・実行メタデータの保存は [M2-02: 汎用 CLI と共通データ入出力](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-02-Simulation-IO) で実装・検証済み（[PR #24](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/24)（レビュー中、[254bacc](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/254bacce8cf7718066ed78eb76310b2f383a4b18)））。

@@ -16,6 +16,6 @@
 - 大量の生データは `data/raw/`（Git 管理外）、集計と実行条件は `data/results/`、手製の契約例は `docs/examples/common_data_v1/` に配置する。
 
 Python 内の型・選別・評価は M1 と M2-01 で実装済み。
-CSV/JSON の永続化と往復検証は M2-02 へ引き継ぐ。
+CSV/JSON の永続化と往復検証は [M2-02: 汎用 CLI と共通データ入出力](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-02-Simulation-IO) で実装・検証済み（[PR #24](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/24)（レビュー中、[254bacc](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/254bacce8cf7718066ed78eb76310b2f383a4b18)））。
 
 作業計画、代替案、トレードオフの詳細は `main` の正本を参照する。
