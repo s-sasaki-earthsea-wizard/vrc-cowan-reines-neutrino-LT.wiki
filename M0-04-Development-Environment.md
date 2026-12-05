@@ -8,7 +8,7 @@
 当時は pytest 0 件。
 
 M1-01（[PR #14](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/14)）で mise・ロック済み workspace と Makefile を整備し、Python 3.12.16 / uv 0.9.18、Node 24.23.0 を使用する環境で install、serve、2 件の test を検証した。
-現行手順は [README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/76480ba891efe2b573ae1ab77494528e9eb683d3/README.md) を参照。
+現行手順は [README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/README.md) を参照。
 
 Geant4 は実ビルド・バッチ実行未実施。
 採用版を M3-01 で固定する。
