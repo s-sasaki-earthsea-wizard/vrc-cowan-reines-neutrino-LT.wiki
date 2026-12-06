@@ -2,7 +2,7 @@
 
 - 状態: **実行・レビュー・マージ済み**（[PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（マージ済み、[947d4a4](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/947d4a41afe642e5a7222cff7f27ad4f9564d8a2)））。
 - 実行日: 2026-12-05（JST）。
-- 正本: [正式数値実験報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/docs/m2_03_formal_experiments.md)、[集計 JSON](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/data/results/formal-v1/aggregate.json)、[実験ドライバ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/scripts/run_formal_experiments.py)。
+- 正本: [正式数値実験報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/e618bbfefbba8df5cc33d61c0ffe776a6af98592/docs/m2_03_formal_experiments.md)、[集計 JSON](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/data/results/formal-v1/aggregate.json)、[実験ドライバ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/scripts/run_formal_experiments.py)。
 - 判定基準: [M0-02 数値モデル設計](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/docs/python_coincidence_model.md)。
 
 ## 正式試行の結果
@@ -31,7 +31,9 @@ SciPy 1.18.1 で Gamma・二項分布の確率と予測範囲を求め、各 see
 レビュー対応後に全12実行・54選別を再実行し、114生CSVのハッシュ・全12集計と分布・provenanceを除く全メタデータと合算結果が初回と一致した。
 標準 make test は399件合格し、補強したテストは旧28件をすり抜けた7変種をすべて検出した。
 初回来歴を変更せず、実行時ソース SHA-256 は [初回レビュー対象版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/269382d3f1fd99b41f66571806d01508aaeec3d1) と一致することを確認した。
-軽微7件に対応し、任意2件は [後続課題](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/docs/m2_03_formal_experiments.md?plain=1#L181-L184) として記録した。
-正式試行専用ドライバは変更せず、後続の [M2-02: 汎用 CLI と共通データ入出力](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-02-Simulation-IO) で互換性方針を定めて全12実行・54選別の読み戻しを検証した（[PR #24](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/24)（レビュー対応済み・再確認待ち、[598c122](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/598c122213fa98880d2f2e0b095e9f7c9d8806c5)））。
+軽微7件に対応し、任意2件は [後続課題](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/e618bbfefbba8df5cc33d61c0ffe776a6af98592/docs/m2_03_formal_experiments.md?plain=1#L181-L184) として記録した。
+正式試行専用ドライバは変更せず、後続の [M2-02: 汎用 CLI と共通データ入出力](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-02-Simulation-IO) で互換性方針を定めて全12実行・54選別の読み戻しを検証した（[PR #24](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/24)（マージ済み、[e618bbf](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/e618bbfefbba8df5cc33d61c0ffe776a6af98592)））。
 正式データ163ファイルの SHA-256 は読み戻し検証前後で一致。
+PR #22 の metadata 拡張互換性の後続指摘は M2-02 マージ後に[返信・解決](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22#discussion_r4816309191)した。
+Gamma の上側 isf に関する任意指摘は将来の課題として残る。
 発表図は [M2-04](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-04-Presentation-Figures)、全体の進捗は [成果・ロードマップ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Project-Status-and-Roadmap) を参照。
