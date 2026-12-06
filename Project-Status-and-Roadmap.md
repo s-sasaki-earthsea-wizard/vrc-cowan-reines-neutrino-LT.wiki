@@ -1,7 +1,7 @@
 # 成果・検証・今後のロードマップ
 
 - 更新日: 2026-12-06（JST）
-- 確認版は main [205d049](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/205d0497f005140e3f9c17d0882aee09a6e42b5f) と E05 のレビュー対象 [a537857](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/a5378573dd2c9cba76d1c946056af4871e239ba1)（[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26)）。
+- 確認版は main [205d049](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/205d0497f005140e3f9c17d0882aee09a6e42b5f) と E05 のレビュー対象 [55b80cd](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/55b80cda5e596511c22f524a2047e2379cc228fe)（[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26)）。
 - 正本: [実装・数値実験計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/docs/implementation_plan.md)、[README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/README.md)、[発表概要](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/docs/project_overview.md)。
 - 直近の成果: M2-03/04 の正式実験と発表図を [PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（マージ済み、[947d4a4](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/947d4a41afe642e5a7222cff7f27ad4f9564d8a2)） で反映。
 - 直近の追加成果: [M2-02: 汎用 CLI と共通データ入出力](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-02-Simulation-IO) を [PR #24](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/24)（マージ済み、[e618bbf](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/e618bbfefbba8df5cc33d61c0ffe776a6af98592)） で反映。
@@ -27,7 +27,7 @@ GitHub で確認した open Issue は LT 構成 [#5](https://github.com/s-sasaki
 | M2 Python 数値実験 | 5/5 マージ済み | E01〜E04 と発表下書き（[PR #25](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25)） |
 | M3 Geant4 基盤 | [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でレビュー中 | 11.4.3 の arm64 ビルド、公式 B1、三槽と陽電子線源を検証 |
 | M4 検出応答 | E05 はレビュー中 | 付与・収支・観測ヒットへの変換を検証（[E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response)） |
-| M5 比較・発表準備 | 一部レビュー中 | 即発段階の比較と [発表図 F7](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/a5378573dd2c9cba76d1c946056af4871e239ba1/slides-jp/assets/images/F7_positron_response.png) を作成、会場確認とリハーサルは未実施 |
+| M5 比較・発表準備 | 一部レビュー中 | 即発段階の比較と [発表図 F7](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/55b80cda5e596511c22f524a2047e2379cc228fe/slides-jp/assets/images/F7_positron_response.png) を作成、会場確認とリハーサルは未実施 |
 
 ## 2. ここまでの成果と根拠
 
@@ -128,7 +128,7 @@ W=16→32 µs で真の受理率は 95.04→94.03%、純度は 59.52→42.68%、
 
 ### E05 陽電子の即発応答（レビュー中）
 
-3 シード合計で 4,935 / 30,000 件の即発候補が成立し、Python の回帰試験は 530 件すべて合格した。[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/a5378573dd2c9cba76d1c946056af4871e239ba1/docs/e05_positron_response_results.md)
+3 シード合計で 4,935 / 30,000 件の即発候補が成立し、レビュー対応後の Python の回帰試験は 546 件すべて合格した。[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/55b80cda5e596511c22f524a2047e2379cc228fe/docs/e05_positron_response_results.md)
 
 ## 5. 次の優先課題
 
@@ -152,5 +152,5 @@ W=16→32 µs で真の受理率は 95.04→94.03%、純度は 59.52→42.68%、
 
 M0-05 の具体日・質疑枠・聴衆の前提知識・説明の比重・参加型要素・資料公開/録画・タイトルと構成の承認は [#5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5) で継続する。
 E05 の次の作業は [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) のレビューと、本編への F7 の配置・会場表示の確認。
-中性子捕獲 E06 と遅延ペア E07 は任意の後続実験とする。[ADR-0007 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/a5378573dd2c9cba76d1c946056af4871e239ba1/docs/adr/0007-geant4-positron-scope.md)
+中性子捕獲 E06 と遅延ペア E07 は任意の後続実験とする。[ADR-0007 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/55b80cda5e596511c22f524a2047e2379cc228fe/docs/adr/0007-geant4-positron-scope.md)
 史実の観測結果、設定した合成モデル、数値実験で得た結果は引き続き区別する。
