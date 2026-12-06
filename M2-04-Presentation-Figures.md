@@ -25,4 +25,5 @@ F6 の平均±標本 SD は seed 間のばらつきの記述であり、母平�
 4図の PNG を目視確認し、別の出力先への再生成で全8ファイルのバイト一致を確認した。
 レビュー対応で F4 の真偽比でない旨の注記、F5 のペア数表記、F6 の中立色の共通凡例を改善した。
 修正後の全8ファイルの再生成一致と F4〜F6 の目視確認も完了した。
-スライドへの配置は M2-05、VRChat の会場距離での表示確認は M5-05 の残作業。
+F3〜F6 は [PR #25](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25) で [Python 版スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/slides-jp/index.html) に配置された。
+E05 の [発表図 F7](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/a5378573dd2c9cba76d1c946056af4871e239ba1/slides-jp/assets/images/F7_positron_response.png) は [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でレビュー中で、VRChat 会場での表示確認は M5-05 に残る。

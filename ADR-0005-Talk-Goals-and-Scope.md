@@ -9,7 +9,7 @@
 
 歴史的実験と検出原理を主軸として、数値実験を検証の手段にする案。
 発表は 30 分予定・2027 年 1 月中旬以降を見込む。
-M2 の Python 版を優先し、余力があれば検証済み Geant4 の比較を本編に含める（標準版）。
+当初の標準版は検証済み Geant4 の比較を含める案で、後続の [ADR-0007](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0007-Geant4-Positron-Scope) で必須範囲を E05 とした（[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でレビュー中）。
 間に合わなければ 30 分の Python 版で発表する。
 具体日・質疑枠・聴衆・本編の比重・タイトル・時間配分は引き続き議論する。
 

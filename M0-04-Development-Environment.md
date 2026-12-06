@@ -8,7 +8,6 @@
 当時は pytest 0 件。
 
 M1-01（[PR #14](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/14)）で mise・ロック済み workspace と Makefile を整備し、Python 3.12.16 / uv 0.9.18、Node 24.23.0 を使用する環境で install、serve、2 件の test を検証した。
-現行手順は [README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/e618bbfefbba8df5cc33d61c0ffe776a6af98592/README.md) を参照。
+現行手順は [README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/README.md) を参照。
 
-Geant4 は実ビルド・バッチ実行未実施。
-採用版を M3-01 で固定する。
+M0-04 の後、Geant4 11.4.3 の Linux arm64 ビルドと B1・E05 のバッチ実行を確認した（[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でレビュー中）。[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/a5378573dd2c9cba76d1c946056af4871e239ba1/docs/e05_positron_response_results.md)

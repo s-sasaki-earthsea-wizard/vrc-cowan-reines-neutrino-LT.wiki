@@ -11,10 +11,10 @@
 中心の問い: なぜ時間差のある信号が反ニュートリノ検出の手掛かりになるのか。
 VRChat の慣習に従い 30 分を超えるトークも LT と呼ぶため、本発表も LT と呼称する。
 発表時間は 30 分予定、開催は 2027 年 1 月中旬以降（具体日は未定）。
-まず Python の E01〜E04、図と発表下書きを完成させ、余力と検証状況が許せば Geant4 E05〜E07 の比較を本編に追加する。
+合意した標準版の Geant4 必須範囲は E05 までで、E06・E07 は後続の任意実験とする（[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でレビュー中）。[ADR-0007 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/a5378573dd2c9cba76d1c946056af4871e239ba1/docs/adr/0007-geant4-positron-scope.md)
 標準版は Geant4 に 6 分を割き、間に合わなければその時間を Python の考察・史実などへ振り替え、同じ 30 分の代替構成とする。
 歴史的背景と対照測定、反応・検出器・模式時系列、E01〜E04 の原理検証を結びつける。
-発表に使う正式な数値実験の結果は未生成。
+Python の E01〜E04 と [Python 版スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/slides-jp/index.html) はマージ済み、[E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response) はレビュー中。
 Python の生成・選別・評価の基盤は実装・検証済み（[現在の到達点](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Project-Status-and-Roadmap)）。
 歴史的根拠は [M0-01 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/physics_notes.md)。
 
