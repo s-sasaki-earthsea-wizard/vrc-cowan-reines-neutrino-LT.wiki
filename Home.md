@@ -1,9 +1,9 @@
 # ライネス＝コーワン実験 — VRChat 物理学集会 LT
 
-調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/205d0497f005140e3f9c17d0882aee09a6e42b5f/docs) を正本とする。
+調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs) を正本とする。
 Wiki には要点・出典と正本へのリンクを掲載し、レビュー中の資料は PR と参照版を明記する。
 
-## 現在の到達点（2026-12-06 JST）
+## 現在の到達点（2026-12-07 JST）
 
 1956 年のライネス＝コーワン実験を題材に、遅延同時計測が反ニュートリノ検出の手掛かりになる理由と限界を説明する。
 
@@ -15,15 +15,15 @@ Wiki には要点・出典と正本へのリンクを掲載し、レビュー中
 - M2-02: [M2-02: 汎用 CLI と共通データ入出力](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-02-Simulation-IO) は実装・検証済み（[PR #24](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/24)（マージ済み、[e618bbf](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/e618bbfefbba8df5cc33d61c0ffe776a6af98592)））。
 - M2-02 の全10指摘を解決し、正式12実行・54選別の読み戻し再検証と全163ファイルのハッシュ一致を確認した。
 - M2-05 の [Python 版スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/slides-jp/index.html) は [PR #25](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25) でマージ済み。
-- [E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response) は正式 3 シードで検証済み、[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でレビュー中。
+- [E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response) は正式 3 シードで検証済み、[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み。
 
 **[成果・検証・今後のロードマップ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Project-Status-and-Roadmap)** に、全体の進捗と未検証事項、実装の構成、次の課題をまとめている。
 
-main には Python の正式数値実験、発表図、汎用 CLI と発表下書きが揃った。
+main に Python の正式数値実験、汎用 CLI、発表下書きと、Geant4 の陽電子即発応答の結果・図 F7 が揃った。[E05 の検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/e05_positron_response_results.md)
 E01〜E03 の事前統計判定と E04 の決定的整合条件を全て満たした。
 レビュー対応後に全12実行・54選別を再実行し、114生CSVと全数値集計が初回と一致した。
 合成モデルの結果であり、史実の実測値ではない。
-VRChat 会場での表示確認は今後の作業。
+次の候補は、F7 を標準版の本編に配置し、史実の出典と会場での見え方を確かめること。
 
 ## Architecture Decision Records (ADR)
 
@@ -38,7 +38,7 @@ VRChat 会場での表示確認は今後の作業。
 
 - [ADR-0006: 共通型・設定・乱数系列](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0006-Common-Models-Config-RNG) — Accepted / マージ済み [PR #17](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/17)
 
-- [ADR-0007](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0007-Geant4-Positron-Scope) — Geant4 の必須範囲は E05、正本は [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でレビュー中。
+- [ADR-0007](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0007-Geant4-Positron-Scope) — Geant4 の必須範囲は E05、正本は [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み。
 
 ## Research Notes
 

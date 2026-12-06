@@ -1,20 +1,20 @@
 # M0-05: LT のゴールと全体構成案
 
 - 状態: **中間ベースライン・議論中**（2026-12-02）。
-  発表時間・時期・実装優先順位は合意済み。
+  発表は 30 分を基準とし、具体日と質疑枠は未確定。
   中間ベースラインとして main にマージ済み（`1d6edfa`）。
   構成詳細は Issue #5 で議論を継続する。
 - [PR #12](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/12) / [Issue #5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5)
-- 正本: [発表目標](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/project_overview.md)、[構成案](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/talk_outline.md)
+- 正本: [発表目標](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/project_overview.md)、[構成案](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/talk_outline.md)
 - [ADR-0005](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0005-Talk-Goals-and-Scope)
 
 中心の問い: なぜ時間差のある信号が反ニュートリノ検出の手掛かりになるのか。
 VRChat の慣習に従い 30 分を超えるトークも LT と呼ぶため、本発表も LT と呼称する。
 発表時間は 30 分予定、開催は 2027 年 1 月中旬以降（具体日は未定）。
-合意した標準版の Geant4 必須範囲は E05 までで、E06・E07 は後続の任意実験とする（[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でレビュー中）。[ADR-0007 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/55b80cda5e596511c22f524a2047e2379cc228fe/docs/adr/0007-geant4-positron-scope.md)
+合意した標準版の Geant4 必須範囲は E05 までで、E06・E07 は後続の任意実験とする（[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み）。[ADR-0007 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/adr/0007-geant4-positron-scope.md)
 標準版は Geant4 に 6 分を割き、間に合わなければその時間を Python の考察・史実などへ振り替え、同じ 30 分の代替構成とする。
 歴史的背景と対照測定、反応・検出器・模式時系列、E01〜E04 の原理検証を結びつける。
-Python の E01〜E04 と [Python 版スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/slides-jp/index.html) はマージ済み、[E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response) はレビュー中。
+Python の E01〜E04 と [Python 版スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/slides-jp/index.html) はマージ済み、[E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response) はマージ済み。
 Python の生成・選別・評価の基盤は実装・検証済み（[現在の到達点](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Project-Status-and-Roadmap)）。
 歴史的根拠は [M0-01 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/8c139134ee6a9f28645152e2f83ac83f49f330dc/docs/physics_notes.md)。
 
