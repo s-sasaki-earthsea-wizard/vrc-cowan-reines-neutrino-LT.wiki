@@ -3,6 +3,10 @@
 調査・設計・ADR の詳細は [リポジトリの docs](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/tree/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs) を正本とする。
 Wiki には要点・出典と正本へのリンクを掲載し、レビュー中の資料は PR と参照版を明記する。
 
+## はじめて読む人へ
+
+水槽の両側の波形から一組の信号を探し、1956年の実験チームが偶然の光とどう見分けたのかをたどれる。[ニュートリノをどう見つけた？　二つの光で読み解くライネス＝コーワン実験](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/How-Two-Flashes-Revealed-the-Neutrino)
+
 ## 現在の到達点（2026-12-07 JST）
 
 1956 年のライネス＝コーワン実験を題材に、遅延同時計測が反ニュートリノ検出の手掛かりになる理由と限界を説明する。
