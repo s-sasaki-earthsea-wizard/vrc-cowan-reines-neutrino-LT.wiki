@@ -11,9 +11,10 @@
 中心の問い: なぜ時間差のある信号が反ニュートリノ検出の手掛かりになるのか。
 VRChat の慣習に従い 30 分を超えるトークも LT と呼ぶため、本発表も LT と呼称する。
 発表時間は 30 分予定、開催は 2027 年 1 月中旬以降（具体日は未定）。
-合意した標準版の Geant4 必須範囲は E05 までで、E06・E07 は後続の任意実験とする（[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み）。[ADR-0007 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/adr/0007-geant4-positron-scope.md)
+合意した標準版の Geant4 必須範囲は E05 までで、E06・E07 は後続の任意実験とする（[PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み）。[ADR-0007 の正本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/c700b55cc9aa0e3606c2247010a6f4eaf2cca877/docs/adr/0007-geant4-positron-scope.md)
 標準版の Geant4 枠は 6 分を目安とし、検証済みの E05 で組む。[標準版の時間配分](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/talk_outline.md)
-E06 はローカル検証を終えており、レビューと持ち時間に応じて約1分の補足を本編または付録に入れるか判断する。[E06 の進捗メモ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response)
+E06 は正式 3 シードを検証し、実装と集計を [PR #27](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/27) でマージした。[E06 の検証概要](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response)
+持ち時間に応じて、E06 の補足を本編または付録に入れるか判断する。
 Python 優先版では同じ枠を Python の考察・史実などに配分する。
 歴史的背景と対照測定、反応・検出器・模式時系列、E01〜E04 の原理検証を結びつける。
 Python の E01〜E04 と [Python 版スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/slides-jp/index.html) はマージ済み、[E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response) はマージ済み。
