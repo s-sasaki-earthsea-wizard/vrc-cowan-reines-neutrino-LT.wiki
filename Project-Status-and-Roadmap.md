@@ -1,6 +1,6 @@
 # 成果・検証・今後のロードマップ
 
-- 更新日: 2026-12-07（JST）
+- 更新日: 2026-12-14（JST）
 - 確認版は [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) を取り込んだ [main 1601555](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/160155515d5718432a7ee0ee60ca63aa96b9e5a0)。
 - 正本: [実装・数値実験計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/implementation_plan.md)、[README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/README.md)、[発表概要](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/947d4a41afe642e5a7222cff7f27ad4f9564d8a2/docs/project_overview.md)。
 - 直近の成果: M2-03/04 の正式実験と発表図を [PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（マージ済み、[947d4a4](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/947d4a41afe642e5a7222cff7f27ad4f9564d8a2)） で反映。
@@ -16,9 +16,11 @@ Python 版の下書きは main にあり、標準版で扱う Geant4 の範囲�
 
 **標準版で使う Python の E01〜E04 と Geant4 の E05 が揃い、発表図 F3〜F7 を作成した。**
 正式実験の事前判定とレビュー対応後の完全再現を確認済み。
-12 月 7 日時点で open PR は 0 件、open Issue は LT 構成 [#5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5) のみで、M2-02 [#23](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/23) は完了・クローズ済み。
+12 月 14 日時点で公開リポジトリの open PR は 0 件、open Issue は LT 構成 [#5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5) のみ。
 [Python 版スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/slides-jp/index.html) は [PR #25](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25) でマージ済み。
 [E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response) の検証結果と図 F7 は [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み。
+標準版の作業ブランチでは、ニュートリノの先史と 1953 年・1956 年の検出器の模式図を追加した。[標準版スライドの作業版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/c611fe9114d12cc189501ba5b108ec95e36d8d4c/slides-jp/index.html)
+E06 はローカルの専用ワークツリーで正式 3 シードを検証し、発表用の図 F7b と補足原稿を作成した。[E06 の進捗メモ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response)
 
 | マイルストーン | 状態 | 到達点・残作業 |
 | --- | --- | --- |
@@ -26,7 +28,7 @@ Python 版の下書きは main にあり、標準版で扱う Geant4 の範囲�
 | M1 Python 基盤 | 6/6 完了 | 共通型、生成、選別、決定的テスト、模式パルス |
 | M2 Python 数値実験 | 5/5 マージ済み | E01〜E04 と発表下書き（[PR #25](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25)） |
 | M3 Geant4 基盤 | [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み | 11.4.3 の arm64 ビルド、公式 B1、三槽と陽電子線源を検証 |
-| M4 検出応答 | E05 はマージ済み | 付与・収支・観測ヒットへの変換を検証（[E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response)） |
+| M4 検出応答 | E05 マージ済み、E06 ローカル検証済み | [E05 の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response)、[E06 の捕獲と槽への付与](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response) |
 | M5 比較・発表準備 | M5-01・02 完了 | 即発段階の比較と [発表図 F7](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/slides-jp/assets/images/F7_positron_response.png) を作成、標準版スライド・初期環境での通し再現・会場リハーサルが残る |
 
 ## 2. ここまでの成果と根拠
@@ -134,6 +136,11 @@ W=16→32 µs で真の受理率は 95.04→94.03%、純度は 59.52→42.68%、
 
 3 シード合計で 4,935 / 30,000 件の即発候補が成立し、レビュー対応後の Python の回帰試験は 546 件すべて合格した。[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/e05_positron_response_results.md)
 
+### E06 中性子の捕獲と遅延応答（ローカル検証済み）
+
+正式 3 シード・30,000 件で中性子の捕獲と捕獲ガンマ線由来の付与を集計し、独立計数と照合した。[条件・結果・検証の要約](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response)
+E06 のコード、集計、図はローカルの未コミット差分にあり、リポジトリでの公開・レビューと発表への採用判断が残る。
+
 ### M2-02 の CLI と集計データ出力
 
 [M2-02: 汎用 CLI と共通データ入出力](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-02-Simulation-IO) を [PR #24](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/24)（マージ済み、[e618bbf](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/e618bbfefbba8df5cc33d61c0ffe776a6af98592)） に実装した。
@@ -144,20 +151,30 @@ W=16→32 µs で真の受理率は 95.04→94.03%、純度は 59.52→42.68%、
 正本は [実装・検証記録](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/e618bbfefbba8df5cc33d61c0ffe776a6af98592/docs/m2_02_simulation_io.md)、main の [実装計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/implementation_plan.md) を参照。
 全10レビュースレッドを解決し、Issue #23 は完了・クローズ済み。
 
-## 5. 次回以降のタスク候補
+## 5. 発表までの残タスク
 
-1. **次回は M5-03 の標準版スライドに F7 を組み込む。**
-   現行の Python 版は本編 24 枚・付録 7 枚で、ノートの配分だけで本編 30 分になる。[下書きの検証](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25)
-   標準版の案では歴史・時間差の例・モデル説明から各 1 分、Python の結果から 3 分を移し、E05 を 6 分で扱う。[標準版の時間配分](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/talk_outline.md)
-   全陽電子を分母にした即発候補の割合を図で説明し、導入・付録の Geant4 の記述と発表者ノートも更新する。[図 F7](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/slides-jp/assets/images/F7_positron_response.png)
-2. **並行して発表条件を確定する（M0-05）。**
-   具体日、質疑を含む持ち時間、聴衆の前提、会場の表示・公開条件を確認し、タイトルと構成を合意する。[Issue #5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5)
-   質疑込みの 30 分枠なら、既存の 25 分＋5 分または 20 分＋10 分の案から本編の長さを決める。[標準版の時間配分](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/talk_outline.md)
-3. **M5-03 の史実と出典を確かめる。**
-   ノートの「要確認」は、1930 年・1934 年を含む年表と、1956 年の対照測定の具体的方法の 2 件で、一次文献の該当箇所を年表・測定表のノートに残す。[スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/slides-jp/index.html)
-4. **M5-04 で通し再現、M5-05 で通しリハーサルを行う。**
-   初期状態のチェックアウトから手順どおりに主要図 F3〜F7 を再生成し、結果と実行条件を記録する。[シミュレーションの再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/simulation/README.md)
-   標準版を計時し、ブラウザ・PDF・VRChat 会場で図の軸・凡例・数式が読めるかを確認する。[実装計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/implementation_plan.md)
-   旧版では外部通信を遮断すると 8 枚で数式が未描画になったため、会場で使う表示方法を決めて確認する。[Python 版の表示検証](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25)
+### 発表成立に必要な作業
 
-余力があれば中性子単独の減速・捕獲（E06）を扱い、その検証後に陽電子と中性子を組にした遅延ペアの比較（E07）へ進む。[ADR-0007](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/adr/0007-geant4-positron-scope.md)
+- [ ] **M0-05 発表条件を確定する。**
+  開催日、質疑を含む持ち時間、聴衆の前提、会場の表示・公開条件を確認し、本編の尺を決める。[Issue #5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5)・[標準版の時間配分](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/talk_outline.md)
+- [ ] **M5-03 標準版スライドに E05 を入れ、時間配分を組み直す。**
+  現在の作業版を起点に、図 F7、全生成に対する即発候補の成立割合、モデル条件を本編に入れ、導入・結論・発表者ノートの Geant4 の記述も揃える。[標準版スライドの作業版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/c611fe9114d12cc189501ba5b108ec95e36d8d4c/slides-jp/index.html)・[図 F7](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/slides-jp/assets/images/F7_positron_response.png)
+- [ ] **M5-03 史実の出典を確認する。**
+  現在の作業版に残る 1956 年の対照測定の具体的方法を一次報告 R2・R3 で確認し、該当ページを発表者ノートに残す。[作業版の確認箇所](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/c611fe9114d12cc189501ba5b108ec95e36d8d4c/slides-jp/index.html#L1209)
+- [ ] **M5-04 初期状態から発表図を再現する。**
+  新しいチェックアウトで手順に沿って F3〜F7 を再生成し、採用した図の版、設定、実行結果を記録する。[再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/simulation/README.md)
+- [ ] **M5-05 最終週に通しリハーサルと表示確認を行う。**
+  確定した尺で計時し、ブラウザ・PDF・VRChat 会場で数式、軸、凡例、文字、出典の視認性を確認する。
+  会場のネットワーク条件に合わせ、数式と図を表示できる方法を確定する。[実装計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/implementation_plan.md)・[Python 版の表示検証](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25)
+
+### 発表に加える場合の作業
+
+- [ ] **E06 をレビューに出す。**
+  実装、再現条件、集計、図 F7b、補足原稿を専用ブランチのコミットにまとめ、PR の確認版を Wiki から参照できるようにする。[E06 の進捗メモ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response)
+- [ ] **E06 の本編・付録・見送りを決める。**
+  発表準備の第3週末を目安に、検証結果と時間配分を見て約1分の補足を本編に入れるか判断する。
+  本編の時間が足りなければ付録に回し、標準版は E05 までで仕上げる。[発表範囲の方針](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0007-Geant4-Positron-Scope)
+
+### 発表後の候補
+
+E07 は、陽電子と中性子を同一イベントで生成し、共通の選別器で遅延時間とペア受理率を比較する研究候補とする。[実験計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/implementation_plan.md)
