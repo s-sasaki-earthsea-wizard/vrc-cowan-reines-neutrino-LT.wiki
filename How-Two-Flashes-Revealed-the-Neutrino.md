@@ -7,6 +7,22 @@
 原子炉では核分裂でできた原子核がベータ崩壊し、電子とともに電子反ニュートリノを放つ。
 その粒子がごくまれに水の中で起こす反応を、実験チームは二つの光を手掛かりに見つけた。[1956年の発見論文（pp. 103–104）][paper]
 
+## 26年前に予言された「見えない粒子」
+
+話は1930年にさかのぼる。
+原子核が電子を出して別の原子核に変わるベータ崩壊では、出てくる電子のエネルギーが毎回ばらばらだった。
+電子だけが出るなら、エネルギーは毎回同じになるはずだ。
+ボーアは、原子核の中ではエネルギー保存則が成り立たない可能性まで考えた。[ライネスのノーベル賞講演][nobel]
+
+1930年12月4日、パウリはテュービンゲンに集まった研究者たちへ手紙を送った。
+電気的に中性でスピン1/2の軽い粒子が電子と一緒に出て、二つでエネルギーを分け合っている、という「窮余の策」だ。
+パウリはこの粒子を「中性子」と呼んだ。
+いまのニュートリノにあたる。[パウリの手紙（CERN Archives の目録）][pauli]・[手紙の写しの画像（Wikimedia Commons、CC BY 4.0）][pauli-scan]
+
+ただし、この粒子は物質とほとんど反応しない。
+1934年には、ベーテとパイエルスが「観測する実際的な方法はない」と結論している。
+理論は広く受け入れられても、実物をとらえた人はいなかった。[ライネスのノーベル賞講演][nobel]
+
 ## 一つの反応で、なぜ二度光るのか
 
 水には水素があり、ふつうの水素の原子核は陽子一個だ。
@@ -87,6 +103,9 @@
 
 [paper]: https://www.nssp.uni-saarland.de/lehre/Vorlesung/Kernphysik_SS19/History/Papers/Cowan_Reines.pdf
 [report]: https://journals.aps.org/pr/abstract/10.1103/PhysRev.117.159
+[nobel]: https://www.nobelprize.org/uploads/2018/06/reines-lecture.pdf
+[pauli]: https://archives.cern.ch/index.php/letter-0259-2
+[pauli-scan]: https://commons.wikimedia.org/wiki/File:Pauli_letter_collection,_letter_to_Lise_Meitner_4_December_1930.pdf
 [physics]: https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/physics_notes.md
 [wave]: https://raw.githubusercontent.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/160155515d5718432a7ee0ee60ca63aa96b9e5a0/slides-jp/assets/images/F3_waveform_and_windows.png
 [figures]: https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/docs/m2_04_presentation_figures.md
