@@ -40,7 +40,7 @@ E06 の Cd/H は約 0.00025 で、1960 年報告の時間スペクトル解析�
 
 - Cd の量を指定しない実行が保存済みの E06（シード 10601）のネイティブ 4 表とバイト単位で一致することを、正式試行の前に確かめた。最初は密度の計算順による丸めで不一致だったが、直した後に一致した。
 - 12 本の捕獲数・遅延の件数と 80% の窓を、集計コードを通さない SQLite の数え直しと照合し、すべて一致した。
-- 標的は E06 と同じく同位体ごとの成分で登録した。回避策を外すと遅延の割合が下がることを、E06 の条件で確かめた（レビュー中の [E06 の確認](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response#同位体ごとの登録をやめた確認レビュー中)）。E10 の水準では確かめていない。
+- 標的は E06 と同じく同位体ごとの成分で登録した。回避策を外すと遅延の割合が下がることを、E06 の条件で確かめた（[E06 の確認](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response#同位体ごとの登録をやめた確認)）。E10 の水準では確かめていない。
 - [再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/6d1346ddaa73779be5e1a5e3c900d655cfc2c222/simulation/README.md#e10-を再現する)
 - 濃い水準の溶液の密度は仮定の値で、実際の水溶液とは照合していない。中性子は 10 keV の単色で、割合と時刻は 1956 年の装置の検出効率や遅延時間ではない。[読み取れないこと](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/6d1346ddaa73779be5e1a5e3c900d655cfc2c222/docs/e10_cadmium_dependence_results.md#読み取れないこと)
 

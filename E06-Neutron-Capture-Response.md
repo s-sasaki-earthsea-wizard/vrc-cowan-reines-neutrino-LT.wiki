@@ -29,9 +29,9 @@ Cd に捕獲された事象では、生成から捕獲までの中央値は 38.7
 本編への採用はスライド準備で扱う。[発表までの残タスク](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Project-Status-and-Roadmap#5-発表までの残タスク)
 Cd の量だけを変えた続きの実験は [E10](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E10-Cadmium-Dependence) に記録した。
 
-## 同位体ごとの登録をやめた確認（レビュー中）
+## 同位体ごとの登録をやめた確認
 
-**main には未マージ（2026-12-21 JST）**。[PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30) の [50480d1](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/50480d19320babbc0276988cdbc96580b0301fe6) で確認した。[検証報告の付録](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e06_neutron_response_results.md#付録-同位体ごとの登録をやめた確認2026-12-21)・[集計](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/data/results/e06-natural-check/summary.json)
+[PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30) で main（[fcd2f62](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/fcd2f62df379227162f761017493f21515a21d76)）にマージした（2026-12-21 JST）。[検証報告の付録](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e06_neutron_response_results.md#付録-同位体ごとの登録をやめた確認2026-12-21)・[集計](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/data/results/e06-natural-check/summary.json)
 
 Geant4 11.4.3 の HP 捕獲は、複数の同位体を持つ元素で、捕獲する同位体を存在比だけで選ぶ（Bugzilla 2782、11.5.0 で修正）。
 E06 は回避のため、標的の Cd と Cl を同位体ごとの成分として登録している。
@@ -46,4 +46,4 @@ E06 は回避のため、標的の Cd と Cl を同位体ごとの成分とし�
 - 回避策を外すと、Cd-113 の割合は天然存在比 12.22% と区間内で一致した。断面積が同位体の選択に効いていない、という不具合の説明どおりである。
 - 以前のメモにあった 8.74% は、1,000 件の予備試行の値だった。同じシード 9061 で再実行すると `events.csv` のデータ行が当時と一致し、18/206 が再現した。
 - 遅延の条件（E10 と同じ定義）を満たした割合は、回避策ありの 22.87% に対し、なしでは 17.77% に下がった。Cd の捕獲の数はほぼ同じで、捕獲する同位体の内訳の違いによる差である。
-- Geant4 11.5 で天然組成のまま実行する確認はしていない。[再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/simulation/README.md#e06-の同位体ごとの登録をやめた確認)
+- Geant4 11.5 で天然組成のまま実行する確認はしていない。[再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/simulation/README.md#e06-の同位体ごとの登録をやめた確認)

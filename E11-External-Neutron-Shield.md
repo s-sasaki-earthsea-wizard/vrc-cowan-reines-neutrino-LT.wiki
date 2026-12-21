@@ -1,8 +1,7 @@
 # E11 外から入る中性子と水素を含む遮蔽
 
-**レビュー中・main には未マージ（2026-12-21 JST）**。
-実装・集計・図は [PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30) の [50480d1](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/50480d19320babbc0276988cdbc96580b0301fe6) で確認した。
-正本は検証報告と合算データ。[計画と事前の予想](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e11_external_neutron_shield_plan.md)・[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e11_external_neutron_shield_results.md)・[合算データ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/data/results/e11-v1/aggregate.json)
+**main にマージ済み**（[PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30)、[fcd2f62](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/fcd2f62df379227162f761017493f21515a21d76)、2026-12-21 JST）。
+正本は検証報告と合算データ。[計画と事前の予想](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e11_external_neutron_shield_plan.md)・[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e11_external_neutron_shield_results.md)・[合算データ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/data/results/e11-v1/aggregate.json)
 
 ## 問いと条件
 
@@ -14,7 +13,7 @@
 
 ## 結果
 
-![遅延型の候補を含むイベントの割合を対数目盛で示した棒グラフ。遮蔽なし 3.0%、遮蔽 500 mm で 0.12%、遮蔽 1,016 mm で 0 件（0.013% 未満）、遮蔽なしで Cd なしでは 0.05%](https://raw.githubusercontent.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/50480d19320babbc0276988cdbc96580b0301fe6/slides-jp/assets/images/external_neutron_shield.png)
+![遅延型の候補を含むイベントの割合を対数目盛で示した棒グラフ。遮蔽なし 3.0%、遮蔽 500 mm で 0.12%、遮蔽 1,016 mm で 0 件（0.013% 未満）、遮蔽なしで Cd なしでは 0.05%](https://raw.githubusercontent.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/fcd2f62df379227162f761017493f21515a21d76/slides-jp/assets/images/external_neutron_shield.png)
 
 図は `e11-v1` の集計から作った。分母はすべて生成した中性子の数（各水準 30,000）で、区間は Wilson 95% 区間。
 
@@ -37,7 +36,7 @@
 | 1,016 mm で 1/10 より強く減る | 一致（0 件） |
 | Cd なしは Cd/H = 0.010 の 1/10 以下 | 一致（1/60） |
 
-遮蔽なしの予想が外れたのは、標的に入った中性子が 13.7% だけで、多くが槽のキシレンの水素に捕まるか外へ出たためである。[予想との違い](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e11_external_neutron_shield_results.md#予想との違い)
+遮蔽なしの予想が外れたのは、標的に入った中性子が 13.7% だけで、多くが槽のキシレンの水素に捕まるか外へ出たためである。[予想との違い](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e11_external_neutron_shield_results.md#予想との違い)
 
 ## 検証と再現
 
@@ -45,6 +44,6 @@
 - 予備試行は二度実行して一致し、正式と同じイメージで再実行しても 19/1,000 件で同じだった。
 - 合算データの 36 項目を SQLite の数え直しと照合し、すべて一致した。
 - 熱領域の Cd 捕獲に占める Cd-113 は、遮蔽なしの 3 本で 288/290、283/283、289/289 だった（事前条件は 100 件以上・95% 以上）。遮蔽ありの 6 本は熱領域の Cd 捕獲が 100 件未満で対象外だったが、すべて Cd-113 だった。
-- 標的は E06・E10 と同じく、Geant4 11.4.3 の捕獲の不具合を避けるため同位体ごとの成分で登録した。[E06 の確認](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response#同位体ごとの登録をやめた確認レビュー中)
-- 生データは Git の管理外で、合算データに SHA-256 を記録した。[再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/simulation/README.md#e11e12-を再現する)
-- 中性子は単色・平行・一つの面だけで、割合は 1956 年の背景の率ではない。遮蔽におがくずの炭素・酸素は入れていない。減衰の予想に使った除去断面積は一次資料で確認していない。[読み取れないこと](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e11_external_neutron_shield_results.md#読み取れないこと)
+- 標的は E06・E10 と同じく、Geant4 11.4.3 の捕獲の不具合を避けるため同位体ごとの成分で登録した。[E06 の確認](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response#同位体ごとの登録をやめた確認)
+- 生データは Git の管理外で、合算データに SHA-256 を記録した。[再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/simulation/README.md#e11e12-を再現する)
+- 中性子は単色・平行・一つの面だけで、割合は 1956 年の背景の率ではない。遮蔽におがくずの炭素・酸素は入れていない。減衰の予想に使った除去断面積は一次資料で確認していない。[読み取れないこと](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e11_external_neutron_shield_results.md#読み取れないこと)

@@ -1,8 +1,7 @@
 # E12 宇宙線ミューオンと 3 槽目の veto
 
-**レビュー中・main には未マージ（2026-12-21 JST）**。
-実装・集計・図は [PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30) の [50480d1](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/50480d19320babbc0276988cdbc96580b0301fe6) で確認した。
-正本は検証報告と合算データ。[計画と事前の予想](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e12_cosmic_muon_veto_plan.md)・[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e12_cosmic_muon_veto_results.md)・[合算データ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/data/results/e12-v1/aggregate.json)
+**main にマージ済み**（[PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30)、[fcd2f62](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/fcd2f62df379227162f761017493f21515a21d76)、2026-12-21 JST）。
+正本は検証報告と合算データ。[計画と事前の予想](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e12_cosmic_muon_veto_plan.md)・[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e12_cosmic_muon_veto_results.md)・[合算データ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/data/results/e12-v1/aggregate.json)
 
 ## 問いと条件
 
@@ -13,7 +12,7 @@
 
 ## 結果
 
-![I と II が同時に光った 14,968 本を、エネルギーの条件と 3 槽目の veto で 2×2 に分けた表。条件外で veto ありが 7,424 本（24.7%）、条件外で veto なしが 7,540 本（25.1%）、条件を通って veto ありが 0 本、条件を通って veto なしが 4 本（0.013%、残る）](https://raw.githubusercontent.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/50480d19320babbc0276988cdbc96580b0301fe6/slides-jp/assets/images/muon_veto.png)
+![I と II が同時に光った 14,968 本を、エネルギーの条件と 3 槽目の veto で 2×2 に分けた表。条件外で veto ありが 7,424 本（24.7%）、条件外で veto なしが 7,540 本（25.1%）、条件を通って veto ありが 0 本、条件を通って veto なしが 4 本（0.013%、残る）](https://raw.githubusercontent.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/fcd2f62df379227162f761017493f21515a21d76/slides-jp/assets/images/muon_veto.png)
 
 図は `e12-v1` の集計から作った。分母は生成したミューオンの数（30,000）で、区間は Wilson 95% 区間。
 
@@ -39,11 +38,11 @@
 残った 4 本は、ミューオンが I だけに入って側面から出たイベントで、時刻はミューオンの通過と同じビン（t = 0）だった。
 I の付与は 3.8〜8.8 MeV と小さく、I の端をかすめて短い距離で抜けたとみられる。
 通過した長さと二次粒子の種類は記録していないので、この読みは付与の大きさからの推定である。
-ミューオンが作った中性子の捕獲は 30,000 本中 3 本で、残った候補とは関係しなかった。[残った 4 本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e12_cosmic_muon_veto_results.md#残った-4-本)
+ミューオンが作った中性子の捕獲は 30,000 本中 3 本で、残った候補とは関係しなかった。[残った 4 本](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e12_cosmic_muon_veto_results.md#残った-4-本)
 
 ## 検証と再現
 
 - 予備試行は二度実行して一致した。輸送のイメージは E11 と同じで、既定の E05・E06・E10 の出力のバイト一致を先に確かめた。
 - 同時・エネルギーの条件・veto・残りの数、ビン単位の 2×2、各層に入った数、捕獲の数を SQLite で数え直し、4 項目（計 14 個の値）すべてが合算データと一致した。
-- 生データは Git の管理外で、合算データに SHA-256 を記録した。[再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/simulation/README.md#e11e12-を再現する)
-- ミューオンは 4 GeV の単色・上面入射だけで、空気シャワーや側面から入るものは扱っていない。veto は閾値なしの正の付与で判定した。結果は 1956 年の装置で veto が不要だったことを意味しない。[読み取れないこと](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e12_cosmic_muon_veto_results.md#読み取れないこと)
+- 生データは Git の管理外で、合算データに SHA-256 を記録した。[再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/simulation/README.md#e11e12-を再現する)
+- ミューオンは 4 GeV の単色・上面入射だけで、空気シャワーや側面から入るものは扱っていない。veto は閾値なしの正の付与で判定した。結果は 1956 年の装置で veto が不要だったことを意味しない。[読み取れないこと](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e12_cosmic_muon_veto_results.md#読み取れないこと)

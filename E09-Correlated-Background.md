@@ -1,8 +1,7 @@
 # E09 相関背景と原子炉 ON/OFF の差引き
 
-**レビュー中・main には未マージ（2026-12-21 JST）**。
-実装・集計・図は [PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30) の [50480d1](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/50480d19320babbc0276988cdbc96580b0301fe6) で確認した。
-正本は検証報告と合算データ。[計画と事前の予想](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e09_correlated_background_plan.md)・[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e09_correlated_background_results.md)・[合算データ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/data/results/e09-v1/aggregate.json)
+**main にマージ済み**（[PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30)、[fcd2f62](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/fcd2f62df379227162f761017493f21515a21d76)、2026-12-21 JST）。
+正本は検証報告と合算データ。[計画と事前の予想](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e09_correlated_background_plan.md)・[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e09_correlated_background_results.md)・[合算データ](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/data/results/e09-v1/aggregate.json)
 
 ## 問いと条件
 
@@ -14,7 +13,7 @@
 
 ## 結果
 
-![窓幅を 1 から 32 µs に変えたときの純度。相関背景なし（E04）は 84% から 43% に下がる。相関背景 25 Hz は 69% から、100 Hz は 45% から下がり、それぞれ上限の 80% と 50% を超えない](https://raw.githubusercontent.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/50480d19320babbc0276988cdbc96580b0301fe6/slides-jp/assets/images/correlated_purity.png)
+![窓幅を 1 から 32 µs に変えたときの純度。相関背景なし（E04）は 84% から 43% に下がる。相関背景 25 Hz は 69% から、100 Hz は 45% から下がり、それぞれ上限の 80% と 50% を超えない](https://raw.githubusercontent.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/fcd2f62df379227162f761017493f21515a21d76/slides-jp/assets/images/correlated_purity.png)
 
 図は `e09-v1` と `formal-v1` の E04 の集計から作った。
 
@@ -35,12 +34,12 @@
 不合格の原因は正式試行の後に診断し、判定は書き換えていない。
 Â は真の偶発を 5〜15% 多く見積もっていた。
 一対一の選別では即発 1 個が組める遅延は 1 個だけであることと、信号・相関背景の即発が先に自分の相手と組むことを、Â が考えていないためとみられる。
-二つの寄与の切り分けと、より良い推定法は試していない。[事後の診断](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e09_correlated_background_results.md#偶発を引きすぎた理由事後の診断)
+二つの寄与の切り分けと、より良い推定法は試していない。[事後の診断](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e09_correlated_background_results.md#偶発を引きすぎた理由事後の診断)
 
 ## 検証と再現
 
 - 相関背景なしの設定で、保存済みの `formal-v1` の E04 の CSV（シードごとに 11 ファイル）と計数が 3 シードとも一致した。
 - 合算データの 108 項目を、集計コードを通さない SQLite の数え直しと照合し、すべて一致した。
 - 相関背景の親事象の数は、率 × 時間のポアソン分布と 4σ 以内で一致した（5/5）。
-- 生データ（約 1.5 GB）は Git の管理外で、合算データに SHA-256 を記録した。[再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/simulation/README.md#e09-を再現するpython)
-- 原子炉の ON/OFF で独立背景の率が変わる効果、不感時間、分解能は入れていない。[読み取れないこと](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/e09_correlated_background_results.md#読み取れないこと)
+- 生データ（約 1.5 GB）は Git の管理外で、合算データに SHA-256 を記録した。[再現手順](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/simulation/README.md#e09-を再現するpython)
+- 原子炉の ON/OFF で独立背景の率が変わる効果、不感時間、分解能は入れていない。[読み取れないこと](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/e09_correlated_background_results.md#読み取れないこと)
