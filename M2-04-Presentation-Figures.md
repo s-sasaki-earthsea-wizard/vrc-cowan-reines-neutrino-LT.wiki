@@ -28,3 +28,9 @@ F6 の平均±標本 SD は seed 間のばらつきの記述であり、母平�
 F3〜F6 は [PR #25](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25) で [Python 版スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/slides-jp/index.html) に配置された。
 E05 の [発表図 F7](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/slides-jp/assets/images/F7_positron_response.png) は [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み。
 標準版の本編への配置は M5-03、VRChat 会場での表示確認は M5-05 に残る。
+
+## その後に加えた図
+
+- E05・E10 の図を含むスライド初稿用の図は [PR #29](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/29) でマージした。[作図記録（main 6d1346d）](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/6d1346ddaa73779be5e1a5e3c900d655cfc2c222/docs/m2_04_presentation_figures.md)
+- E09・E11・E12 の 5 点（`correlated_purity`、`correlated_delta_t`、`on_off_subtraction`、`external_neutron_shield`、`muon_veto`）は [PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30) でレビュー中（未マージ）。二度描いた PNG・SVG がバイト単位で一致し、既存の図は変わっていないことを確かめた。スライドへの配置はまだしていない。[作図記録（50480d1）](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/50480d19320babbc0276988cdbc96580b0301fe6/docs/m2_04_presentation_figures.md)
+- 各図の結果は [E09](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E09-Correlated-Background)・[E11](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E11-External-Neutron-Shield)・[E12](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E12-Cosmic-Muon-Veto) を参照。
