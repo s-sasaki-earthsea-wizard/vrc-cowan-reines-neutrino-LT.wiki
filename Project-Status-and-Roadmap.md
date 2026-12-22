@@ -1,8 +1,8 @@
 # 成果・検証・今後のロードマップ
 
-- 更新日: 2026-12-21（JST）
-- 確認版は E09・E11・E12 の [PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30) を取り込んだ [main fcd2f62](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/fcd2f62df379227162f761017493f21515a21d76)。
-- 正本: [実装・数値実験計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/implementation_plan.md)、[README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/README.md)、[発表概要](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/fcd2f62df379227162f761017493f21515a21d76/docs/project_overview.md)。
+- 更新日: 2026-12-22（JST）
+- 確認版は E07 の [PR #32](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/32) を取り込んだ [main 0e96f80](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/0e96f807db80d2acc33b897bd55438b2030ad815)。
+- 正本: [実装・数値実験計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/0e96f807db80d2acc33b897bd55438b2030ad815/docs/implementation_plan.md)、[README](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/0e96f807db80d2acc33b897bd55438b2030ad815/README.md)、[発表概要](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/0e96f807db80d2acc33b897bd55438b2030ad815/docs/project_overview.md)。
 - 直近の成果: M2-03/04 の正式実験と発表図を [PR #22](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/22)（マージ済み、[947d4a4](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/947d4a41afe642e5a7222cff7f27ad4f9564d8a2)） で反映。
 - 直近の追加成果: [M2-02: 汎用 CLI と共通データ入出力](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-02-Simulation-IO) を [PR #24](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/24)（マージ済み、[e618bbf](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/e618bbfefbba8df5cc33d61c0ffe776a6af98592)） で反映。
 - 索引: [Wiki Home](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/Home)。
@@ -16,13 +16,14 @@ Python 版の下書きは main にあり、標準版で扱う Geant4 の範囲�
 
 **標準版で使う Python の E01〜E04 と Geant4 の E05 が揃い、発表図 F3〜F7 を作成した。**
 正式実験の事前判定とレビュー対応後の完全再現を確認済み。
-12 月 21 日時点で公開リポジトリの open PR は 0 件、open Issue は LT 構成 [#5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5) のみ。
+12 月 22 日時点で公開リポジトリの open PR は 0 件、open Issue は LT 構成 [#5](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/5) と、Geant4 の標的の質量比の範囲の検査 [#34](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/34) の 2 件。
 [Python 版スライド下書き](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/205d0497f005140e3f9c17d0882aee09a6e42b5f/slides-jp/index.html) は [PR #25](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25) でマージ済み。
 [E05 陽電子の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response) の検証結果と図 F7 は [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み。
 標準版の作業ブランチでは、ニュートリノの先史と 1953 年・1956 年の検出器の模式図を追加した。[標準版スライドの作業版](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/c611fe9114d12cc189501ba5b108ec95e36d8d4c/slides-jp/index.html)
 E06 は正式 3 シードを検証し、実装・集計・再現手順を [PR #27](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/27) でマージした。[E06 の検証概要](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response)
 [E10 Cd の量と遅延時間](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E10-Cadmium-Dependence) と、E05・E10 を本編に入れたスライド初稿（本編 31 枚・付録 13 枚）は [PR #29](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/29) でマージした。
 遅延同時計測だけでは除けない背景の対照として、[E09](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E09-Correlated-Background)・[E11](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E11-External-Neutron-Shield)・[E12](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E12-Cosmic-Muon-Veto) を検証し、[PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30) でマージした。
+発表とは切り離した追加実験として、逆ベータ崩壊の陽電子と中性子を同じイベントで追跡する E07 を [PR #31](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/31) と [PR #32](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/32) でマージした。[ADR-0008 と結果の要約](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0008-E07-IBD-Cadmium-Dependence)
 
 | マイルストーン | 状態 | 到達点・残作業 |
 | --- | --- | --- |
@@ -30,7 +31,7 @@ E06 は正式 3 シードを検証し、実装・集計・再現手順を [PR #2
 | M1 Python 基盤 | 6/6 完了 | 共通型、生成、選別、決定的テスト、模式パルス |
 | M2 Python 数値実験 | 5/5 マージ済み | E01〜E04 と発表下書き（[PR #25](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/25)） |
 | M3 Geant4 基盤 | [PR #26](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/26) でマージ済み | 11.4.3 の arm64 ビルド、公式 B1、三槽と陽電子線源を検証 |
-| M4 検出応答 | E05・E06・E10・E11・E12 マージ済み | [E05 の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response)、[E06 の捕獲と槽への付与](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response)、[E10 の Cd の量](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E10-Cadmium-Dependence)、[E11 の遮蔽](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E11-External-Neutron-Shield)・[E12 の veto](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E12-Cosmic-Muon-Veto)（[PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30)） |
+| M4 検出応答 | E05・E06・E07・E10・E11・E12 マージ済み | [E05 の即発応答](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E05-Positron-Prompt-Response)、[E06 の捕獲と槽への付与](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response)、[E07 の Cd の量と時間差](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0008-E07-IBD-Cadmium-Dependence)（[PR #32](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/32)）、[E10 の Cd の量](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E10-Cadmium-Dependence)、[E11 の遮蔽](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E11-External-Neutron-Shield)・[E12 の veto](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E12-Cosmic-Muon-Veto)（[PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30)） |
 | M5 比較・発表準備 | M5-01・02 完了、スライド初稿マージ済み | 即発段階の比較と [発表図 F7](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/160155515d5718432a7ee0ee60ca63aa96b9e5a0/slides-jp/assets/images/F7_positron_response.png) を作成、E05・E10 を入れた初稿は [PR #29](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/29)。尺の調整・初期環境での通し再現・会場リハーサルが残る |
 
 ## 2. ここまでの成果と根拠
@@ -57,6 +58,7 @@ E06 は正式 3 シードを検証し、実装・集計・再現手順を [PR #2
 | E06 の図 | 捕獲時刻と槽への付与の図 F7b（マージ済み） | [PR #28](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/28) |
 | E10・スライド初稿 | [E10 Cd の量と遅延時間](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E10-Cadmium-Dependence)、本編 31 枚・付録 13 枚の初稿（マージ済み） | [PR #29](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/29) |
 | E09・E11・E12 | [相関背景と ON/OFF](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E09-Correlated-Background)、[外から入る中性子と遮蔽](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E11-External-Neutron-Shield)、[宇宙線ミューオンと veto](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E12-Cosmic-Muon-Veto)、E06 の同位体の確認（マージ済み） | [PR #30](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/30) |
+| E07 | [逆ベータ崩壊の追跡と Cd の量](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0008-E07-IBD-Cadmium-Dependence)、Cd-113 と材料の効果を分ける追加の計算（マージ済み） | [PR #31](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/31)、[PR #32](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/32) |
 
 ## 3. 実装の構成
 
@@ -169,6 +171,13 @@ Cd なしでは遅延の条件を満たしたのは 0.05% だけで、Cd/H = 0.0
 既定の E05・E06・E10 の出力は新しいイメージでバイト単位で一致し、各集計は SQLite の数え直しと一致した。
 E06 の同位体ごとの登録をやめた確認も同じ PR に含む。[E06 の確認](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/E06-Neutron-Capture-Response#同位体ごとの登録をやめた確認)
 
+### E07 逆ベータ崩壊と Cd の量（マージ済み）
+
+逆ベータ崩壊の陽電子と中性子を同じイベントで追跡し、標的の Cd/H を 0、0.005、0.010 に変えて、各 100,117 事象の時間差と対の数を比べた。
+Cd/H を 0.005 から 0.010 にすると、0.75〜7 µs の時間差の平均は 3.02 µs から 2.68 µs に短くなり、Cd なしでは原子炉に伴う対は偶発と区別できなかった。
+対の数は 0.75〜7 µs で 1.014 ± 0.023 倍とほとんど変わらず、事前の判定 4 つのうち 3 つが不合格だった。
+追加の計算で、Cd-113 による増加（約 1.14 倍）と、それ以外の材料による減少（約 0.89 倍）が打ち消し合ったと分かった。[ADR-0008 と結果の要約](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0008-E07-IBD-Cadmium-Dependence)・[検証報告](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/0e96f807db80d2acc33b897bd55438b2030ad815/docs/e07_ibd_cadmium_results.md)・[追加の計算の結果](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/0e96f807db80d2acc33b897bd55438b2030ad815/docs/e07_cd113_substitution_results.md)
+
 ### M2-02 の CLI と集計データ出力
 
 [M2-02: 汎用 CLI と共通データ入出力](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/M2-02-Simulation-IO) を [PR #24](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/pull/24)（マージ済み、[e618bbf](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/commit/e618bbfefbba8df5cc33d61c0ffe776a6af98592)） に実装した。
@@ -210,5 +219,6 @@ E06 の同位体ごとの登録をやめた確認も同じ PR に含む。[E06 �
 
 ### 発表後の候補
 
-E07 は、陽電子と中性子を同一イベントで生成し、共通の選別器で遅延時間とペア受理率を比較する研究候補とする。[実験計画](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/blob/c700b55cc9aa0e3606c2247010a6f4eaf2cca877/docs/implementation_plan.md)
+E07 は発表の準備と切り離して先に実施した。スライドには入れていない。[ADR-0008](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/wiki/ADR-0008-E07-IBD-Cadmium-Dependence)
+E07 の続きでは、標的の密度と組成（Cd・Cl）の効果を分ける計算と、Geant4 の標的の質量比の範囲の検査（[#34](https://github.com/s-sasaki-earthsea-wizard/vrc-cowan-reines-neutrino-LT/issues/34)）を候補とする。
 E09 の偶発の見積もりの改善（相関の時間より十分遅らせた窓で偶発を数える方法など）と、Geant4 11.5 で天然組成のまま E06 を実行する確認も候補とする。
